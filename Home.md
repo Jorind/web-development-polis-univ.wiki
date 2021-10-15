@@ -5,3 +5,7 @@ Materialet pergatitore
 * [ Libri HTML & CSS](https://drive.google.com/file/d/1xSi0weKMmly7y7TDFBH2rt0JpC0dD4Nt/view?usp=sharing)
 
 * [ Libri Javascript](https://drive.google.com/file/d/1zkKVRFBJ3IOl-mkWQCVXN48dO6Gi15cc/view?usp=sharing)
+
+* [Si funksionon Web](https://drive.google.com/file/d/1zkKVRFBJ3IOl-mkWQCVXN48dO6Gi15cc/view?usp=sharing)
+
+* [Prezantimi Power Point](https://docs.google.com/presentation/d/1qO8crIll28HusDG2zojRx-HzNwxx72gf/edit?usp=sharing&ouid=115122701863756287130&rtpof=true&sd=true)
