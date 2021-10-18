@@ -7,3 +7,7 @@
 * [Si funksionon Web(.doc)](https://drive.google.com/file/d/1zkKVRFBJ3IOl-mkWQCVXN48dO6Gi15cc/view?usp=sharing)
 
 * [Prezantimi Power Point](https://docs.google.com/presentation/d/1qO8crIll28HusDG2zojRx-HzNwxx72gf/edit?usp=sharing&ouid=115122701863756287130&rtpof=true&sd=true)
+
+* [Discord Server]
+
+* [Figma Account]
