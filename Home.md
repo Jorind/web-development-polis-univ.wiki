@@ -25,8 +25,8 @@
 
 > WHO IS LOOK UP
 (gTLD)https://www.icann.org/resources/pages/listing-2012-02-25-en <br>
-
+Third parties <br/>
 * https://whois.domaintools.com/universitetipolis.edu.al
-* 			https://www.iana.org/whois?q=example.com
-* 			https://ipinfo.info/html/ip_checker.php
-* 			https://sitechecker.pro/expired-domain-checker/
+* https://www.iana.org/whois?q=example.com
+* https://ipinfo.info/html/ip_checker.php
+* https://sitechecker.pro/expired-domain-checker/
