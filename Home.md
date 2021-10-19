@@ -13,7 +13,7 @@
 * [Figma Account]
 
 ## Si te blejme nje domain
-[ICANN](https://www.icann.org/resources/pages/welcome-2012-02-25-en)
+[ICANN](https://www.icann.org/resources/pages/welcome-2012-02-25-en) <br/>
 https://www.iana.org/domains/root/db (.com ; .al)
  <br/>
 > (.com Verisign registrars) https://www.verisign.com/en_US/domain-names/domain-registrar/index.xhtml <br/>
