@@ -13,7 +13,7 @@
 * [Figma Account]
 
 ## Si te blejme nje domain
-[ICANN](https://www.icann.org/resources/pages/welcome-2012-02-25-en) <br/>
+> [ICANN](https://www.icann.org/resources/pages/welcome-2012-02-25-en) <br/>
 * https://www.iana.org/domains/root/db (.com ; .al) 
 * Accredited Registrars(https://www.icann.org/en/accredited-registrars?page=1&sort-param=name&sort-direction=asc)
  <br/>
