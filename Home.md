@@ -15,6 +15,7 @@
 ## Si te blejme nje domain
 
 https://www.iana.org/domains/root/db (.com ; .al)
-   (.com Verisign registrars) <br/>https://www.verisign.com/en_US/domain-names/domain-registrar/index.xhtml
-   (.al Akep registrars)  https://akep.al/2018/12/08/informacion/?t=1
+   (.com Verisign registrars) 
+       <br/>https://www.verisign.com/en_US/domain-names/domain-registrar/index.xhtml
+   (.al Akep registrars)  <br/>https://akep.al/2018/12/08/informacion/?t=1
 
