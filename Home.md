@@ -14,4 +14,4 @@
 
 ## Si te blejme nje domain
 
-https://www.iana.org/domains/root/db (kerko per .com dhe .al)
+https://www.iana.org/domains/root/db (.com ; .al)
