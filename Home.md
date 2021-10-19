@@ -1,8 +1,8 @@
 #  Programim ne web
 > ## Materialet pergatitore
-* [ [HTML & CSS]- Jon Duckett - HTML & CSS_ Design and Build Websites-Wiley](https://drive.google.com/file/d/1xSi0weKMmly7y7TDFBH2rt0JpC0dD4Nt/view?usp=sharing)
+* [ [HTML & CSS]- Jon Duckett - HTML & CSS_ Design and Build Websites-Wiley](https://drive.google.com/file/d/1V4DGgeNDHI803DdlgBjinmEUKPa4tQHA/view?usp=sharing)
 
-* [[Javascript] - Jon Duckett - JavaScript and JQuery_ Interactive Front-End Web Development-Wiley](https://drive.google.com/file/d/1zkKVRFBJ3IOl-mkWQCVXN48dO6Gi15cc/view?usp=sharing)
+* [[Javascript] - Jon Duckett - JavaScript and JQuery_ Interactive Front-End Web Development-Wiley](https://drive.google.com/file/d/1idJMvKajivGvqpvcPpKomG5Y1Z4XMFVS/view?usp=sharing)
 
 * [Si funksionon Web(.doc)](https://drive.google.com/file/d/1zkKVRFBJ3IOl-mkWQCVXN48dO6Gi15cc/view?usp=sharing)
 
