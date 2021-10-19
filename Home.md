@@ -17,6 +17,7 @@
 * https://www.iana.org/domains/root/db (.com ; .al) 
 * Accredited Registrars(https://www.icann.org/en/accredited-registrars?page=1&sort-param=name&sort-direction=asc)
  <br/>
+
 > (.com Verisign registrars) https://www.verisign.com/en_US/domain-names/domain-registrar/index.xhtml <br/>
 * Go Daddy
 * Hostgator (https://www.hostgator.com/help/article/hostgator-domain-registrars) <br/>
