@@ -23,3 +23,5 @@
 * Hostgator (https://www.hostgator.com/help/article/hostgator-domain-registrars) <br/>
 > (.al Akep registrars) https://akep.al/2018/12/08/informacion/?t=1 <br/>
 
+> WHO IS LOOK UP
+(gTLD)https://www.icann.org/resources/pages/listing-2012-02-25-en <br>
