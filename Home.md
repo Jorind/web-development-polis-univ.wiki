@@ -17,6 +17,6 @@
 https://www.iana.org/domains/root/db (.com ; .al) <br/>
    (.com Verisign registrars) https://www.verisign.com/en_US/domain-names/domain-registrar/index.xhtml <br/>
 *  Go Daddy
-*  Hostgator (https://www.hostgator.com/help/article/hostgator-domain-registrars)
+*  Hostgator (https://www.hostgator.com/help/article/hostgator-domain-registrars) <br/>
    (.al Akep registrars) https://akep.al/2018/12/08/informacion/?t=1 <br/>
 
