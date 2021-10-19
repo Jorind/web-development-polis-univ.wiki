@@ -15,7 +15,6 @@
 ## Si te blejme nje domain
 
 https://www.iana.org/domains/root/db (.com ; .al)
-***
  <br/>
 > (.com Verisign registrars) https://www.verisign.com/en_US/domain-names/domain-registrar/index.xhtml <br/>
 * Go Daddy
