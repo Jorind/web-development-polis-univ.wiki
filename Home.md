@@ -1,5 +1,5 @@
-# # Programim ne web
-## ## Materialet pergatitore
+#  Programim ne web
+## Materialet pergatitore
 * [ [HTML & CSS]- Jon Duckett - HTML & CSS_ Design and Build Websites-Wiley](https://drive.google.com/file/d/1xSi0weKMmly7y7TDFBH2rt0JpC0dD4Nt/view?usp=sharing)
 
 * [[Javascript] - Jon Duckett - JavaScript and JQuery_ Interactive Front-End Web Development-Wiley](https://drive.google.com/file/d/1zkKVRFBJ3IOl-mkWQCVXN48dO6Gi15cc/view?usp=sharing)
@@ -13,3 +13,5 @@
 * [Figma Account]
 
 ## Si te blejme nje domain
+
+https://www.iana.org/domains/root/db (kerko per .com dhe .al)
