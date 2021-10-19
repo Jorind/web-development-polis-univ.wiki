@@ -21,11 +21,12 @@
 > (.com Verisign registrars) https://www.verisign.com/en_US/domain-names/domain-registrar/index.xhtml <br/>
 * Go Daddy
 * Hostgator (https://www.hostgator.com/help/article/hostgator-domain-registrars) <br/>
-> (.al Akep registrars) https://akep.al/2018/12/08/informacion/?t=1 <br/>
-
+> (.al Akep registrars) https://akep.al/2018/12/08/informacion/?t=1
+* [Domain e rezervuar ne AKEP](https://akep.al/wp-content/uploads/images/stories/AKEP/rregullore/2018/Lista_me_emrat_e_rezervuar_t%C3%AB_domaineve_.al_dhe_nendomaineve.pdf)
+* [Domain e ndaluar ne Akep](https://akep.al/wp-content/uploads/images/stories/AKEP/rregullore/2018/Lista_me_emrat_e_ndaluar_te_domaineve_.al_dhe_nendomaineve.pdf)
 > WHO IS LOOK UP
 (gTLD)https://www.icann.org/resources/pages/listing-2012-02-25-en <br>
-Third parties <br/>
+Third parties lookup <br/>
 * https://whois.domaintools.com/universitetipolis.edu.al
 * https://www.iana.org/whois?q=example.com
 * https://ipinfo.info/html/ip_checker.php
