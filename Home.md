@@ -1,5 +1,5 @@
 #  Programim ne web
-## Materialet pergatitore
+> ## Materialet pergatitore
 * [ [HTML & CSS]- Jon Duckett - HTML & CSS_ Design and Build Websites-Wiley](https://drive.google.com/file/d/1xSi0weKMmly7y7TDFBH2rt0JpC0dD4Nt/view?usp=sharing)
 
 * [[Javascript] - Jon Duckett - JavaScript and JQuery_ Interactive Front-End Web Development-Wiley](https://drive.google.com/file/d/1zkKVRFBJ3IOl-mkWQCVXN48dO6Gi15cc/view?usp=sharing)
@@ -12,8 +12,8 @@
 
 * [Figma Account]
 
-## Si te blejme nje domain
-> [ICANN](https://www.icann.org/resources/pages/welcome-2012-02-25-en) <br/>
+> ## Si te blejme nje domain
+ [Cfare eshte ICANN](https://www.icann.org/resources/pages/welcome-2012-02-25-en) <br/>
 * [All gTLD and ccTLD managed by ICANN](https://www.iana.org/domains/root/db)   (.com ; .al)
 * [List of all companies accredited to act out as Registrars for gTLD](https://www.icann.org/en/accredited-registrars?page=1&sort-param=name&sort-direction=asc)
  <br/>
