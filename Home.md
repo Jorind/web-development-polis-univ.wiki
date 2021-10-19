@@ -8,7 +8,7 @@
 
 * [Prezantimi Power Point](https://docs.google.com/presentation/d/1qO8crIll28HusDG2zojRx-HzNwxx72gf/edit?usp=sharing&ouid=115122701863756287130&rtpof=true&sd=true)
 
-* [Discord Server]
+* [Discord Server](https://discord.gg/uzTyBFSU)
 
 * [Figma Account]
 
