@@ -4,9 +4,9 @@
 
 * [[Javascript] - Jon Duckett - JavaScript and JQuery_ Interactive Front-End Web Development-Wiley](https://drive.google.com/file/d/1idJMvKajivGvqpvcPpKomG5Y1Z4XMFVS/view?usp=sharing)
 
-* [Si funksionon Web(.doc)](https://drive.google.com/file/d/1zkKVRFBJ3IOl-mkWQCVXN48dO6Gi15cc/view?usp=sharing)
+* [Si funksionon Web(.doc)](https://docs.google.com/document/d/1DaF1TQO5lPNvaWptSRKCzfJWHunbzU4y/edit?usp=sharing&ouid=115122701863756287130&rtpof=true&sd=true)
 
-* [Prezantimi Power Point](https://docs.google.com/presentation/d/1qO8crIll28HusDG2zojRx-HzNwxx72gf/edit?usp=sharing&ouid=115122701863756287130&rtpof=true&sd=true)
+* [Prezantimi Power Point](https://docs.google.com/presentation/d/1yTbm5kd_BvRVmmaqFDbpxaY1Y3SaxUmt/edit?usp=sharing&ouid=115122701863756287130&rtpof=true&sd=true)
 
 * [Discord Server](https://discord.gg/uzTyBFSU)
 
