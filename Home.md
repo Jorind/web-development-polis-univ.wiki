@@ -6,7 +6,7 @@
 
 * [Si funksionon Web(.doc)](https://docs.google.com/document/d/1GKWMTxJROH8UHQe81kB7O3jBZb752T2n/edit?usp=sharing&ouid=115122701863756287130&rtpof=true&sd=true)
 
-* [Prezantimi Power Point](https://docs.google.com/presentation/d/1yTbm5kd_BvRVmmaqFDbpxaY1Y3SaxUmt/edit?usp=sharing&ouid=115122701863756287130&rtpof=true&sd=true)
+* [Prezantimi Power Point](https://docs.google.com/presentation/d/1GhjpRiPwfeq6pgw3cUSkB8hZh33ftfQP/edit?usp=sharing&ouid=115122701863756287130&rtpof=true&sd=true)
 
 * [Discord Server](https://discord.gg/uzTyBFSU)
 
