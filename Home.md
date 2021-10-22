@@ -13,6 +13,7 @@
 * [Figma Account]
 
 > ## Si te blejme nje domain
+  ###  Informacion te pergjithshme
 * [Cfare eshte ICANN](https://www.icann.org/resources/pages/welcome-2012-02-25-en) <br/>
 * [All gTLD and ccTLD managed by ICANN](https://www.iana.org/domains/root/db)   (.com ; .al)
 * [List of all companies accredited to act out as Registrars for gTLD](https://www.icann.org/en/accredited-registrars?page=1&sort-param=name&sort-direction=asc)
