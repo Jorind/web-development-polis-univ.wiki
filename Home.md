@@ -10,8 +10,6 @@
 
 * [Discord Server](https://discord.gg/uzTyBFSU)
 
-* [Figma Account]
-
 > ## Si te blejme nje domain <br/>
   
 >  ###  Informacion te pergjithshme 
