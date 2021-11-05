@@ -8,7 +8,7 @@
 
 * [Prezantimi Power Point(kapitulli 1)](https://docs.google.com/presentation/d/1GhjpRiPwfeq6pgw3cUSkB8hZh33ftfQP/edit?usp=sharing&ouid=115122701863756287130&rtpof=true&sd=true)
 
-* [CSS Layout- Flex Grid][CSS Layout - Flex Grid](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+* [CSS Layout - Flex Grid](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
 * [Discord Server](https://discord.gg/uzTyBFSU)
 
