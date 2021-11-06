@@ -63,6 +63,7 @@ Third parties lookup <br/>
 <hr/>
 
 > ## What's Next (Useful Tools)
+*[CSS Layout - Small Components](https://csslayout.io/)
 * [ColorZilla](https://chrome.google.com/webstore/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp)
 * [Corporate Ipsum](https://chrome.google.com/webstore/detail/corporate-ipsum/lfmadckmfehehmdnmhaebniooenedcbb)
 * [Download All Images](https://chrome.google.com/webstore/detail/download-all-images/ifipmflagepipjokmbdecpmjbibjnakm)
