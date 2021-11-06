@@ -62,7 +62,11 @@ Third parties lookup <br/>
 
 <hr/>
 
-> ## Useful Tools
+> ## What's Next (Useful Tools)
 * [ColorZilla](https://chrome.google.com/webstore/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp)
 * [Corporate Ipsum](https://chrome.google.com/webstore/detail/corporate-ipsum/lfmadckmfehehmdnmhaebniooenedcbb)
 * [Download All Images](https://chrome.google.com/webstore/detail/download-all-images/ifipmflagepipjokmbdecpmjbibjnakm)
+* [Page Layout Viewer](https://chrome.google.com/webstore/detail/page-layout-viewer/makebgpehkkgjmcafhhicmbbmpdccnbp)
+* [Web Developer](https://chrome.google.com/webstore/detail/web-developer/bfbameneiokkgbdmiekhjnmfkcnldhhm)
+* [What Font](https://chrome.google.com/webstore/detail/what-font/fmfgbopohghcgcnikjphmdbgengkoine)
+[Window Resizer](https://chrome.google.com/webstore/detail/window-resizer/kkelicaakdanhinjdeammmilcgefonfh)
